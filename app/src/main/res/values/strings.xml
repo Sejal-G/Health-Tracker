@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Health Tracker</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="daily_tracker">Daily Tracker</string>
+    <string name="weekly_tracker">Weekly Tracker</string>
+    <string name="monthly_stats">Monthly Stats</string>
+    <string name="what_are_you_eating_today">What are you eating today?</string>
+    <string name="add_image">Add Image</string>
+    <string name="show_stats">Show Stats</string>
+    <string name="add_to_tracker">Add to Tracker</string>
+    <string name="login">Login</string>
+    <string name="guest">Guest</string>
+    <string name="profile">Profile</string>
+    <string name="age">Age</string>
+    <string name="gender">Gender</string>
+    <string name="bmi">BMI</string>
+    <string name="fats">Fats</string>
+    <string name="carbs">Carbs</string>
+    <string name="protein">Protein</string>
+    <string name="fiber">Fiber</string>
+    <string name="intake">Intake</string>
+    <string name="expected">Expected</string>
+</resources>
